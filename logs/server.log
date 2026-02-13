@@ -1,0 +1,12 @@
+2026-02-13 13:03:52 [main] INFO  org.example.UDPServer - UDP Server started on port 5000
+2026-02-13 13:05:48 [main] INFO  org.example.UDPClient - UDP Client started
+2026-02-13 13:06:09 [main] INFO  org.example.UDPClient - Message sent to server
+2026-02-13 13:06:09 [main] INFO  org.example.UDPServer - New request received from /127.0.0.1:59702
+2026-02-13 13:06:09 [pool-2-thread-1] INFO  org.example.UDPRequestHandler - Processing message: Hi Cesar, it´s Eugenia
+2026-02-13 13:06:09 [pool-2-thread-1] INFO  org.example.UDPRequestHandler - Response sent to client
+2026-02-13 13:06:09 [main] INFO  org.example.UDPClient - Response received: Server response: HI CESAR, IT´S EUGENIA
+2026-02-13 13:06:43 [main] INFO  org.example.UDPClient - Message sent to server
+2026-02-13 13:06:43 [main] INFO  org.example.UDPServer - New request received from /127.0.0.1:59702
+2026-02-13 13:06:43 [pool-2-thread-2] INFO  org.example.UDPRequestHandler - Processing message: I hope I can get a really good grade so I can go to college next year
+2026-02-13 13:06:43 [main] INFO  org.example.UDPClient - Response received: Server response: I HOPE I CAN GET A REALLY GOOD GRADE SO I CAN GO TO COLLEGE NEXT YEAR
+2026-02-13 13:06:43 [pool-2-thread-2] INFO  org.example.UDPRequestHandler - Response sent to client
